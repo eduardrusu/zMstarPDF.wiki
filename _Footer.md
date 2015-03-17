@@ -1,0 +1,1 @@
+Each point in the data is the ratio of the weights (e.g. number of galaxies) in the HE0435 4'x4' field, and a field of the same size from CFHTLens. Masks cover the same regions in both fields, and CFHTLens fields with more than 50% or 75% of their area masked are removed. The best-fit values for z and Mstar from the CFHTLens catalogue are used. 
