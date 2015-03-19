@@ -15,3 +15,5 @@ Same as above, for i<23
 
 ![](https://github.com/eduardrusu/zMstarPDF/blob/32522b5e4098788da4bb16c80a68204049c3be51/Data/HE0435overdensities_samp_noCFHTLENSsamp.png)
 Similar to the third plot, but this time P(z) and P(Mstar) were only considered for the HE0435 objects
+
+Here is a z-photoz plot using a fraction of the galaxies from Stefan's simulations. It seems the colors attached to the galaxies (simulated using the Bower, Guo and SA models) are realistic enough to recover their simulated redshift with BPZ. 
