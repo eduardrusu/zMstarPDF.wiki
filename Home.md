@@ -1,6 +1,14 @@
 # Welcome to the zMstarPDF wiki!
 
-Here are some initial histograms of the various weight ratios (HE0435 against the CFHTLens calibration fields), from our quest to understand systematics. These are work in progress and are by no means the final results.
+Our goal is to infer Mstar and redshift jointly for all galaxies in our strong lens fields, our calibration (CFHTLS) fields, and the corresponding analog fields in the Millennium Simulation. We can then use these to infer, approximately, the external convergence in our lens fields - but we need to estimate the systematic errors that we have likely incurred by doing this.
+
+* **[Systematic Error Action Plan](https://github.com/eduardrusu/zMstarPDF/wiki/Plan-of-action-for-systematics-checks)**
+
+-----
+
+## Latest news:
+ 
+DATE: Here are some initial histograms of the various weight ratios (HE0435 against the CFHTLens calibration fields), from our quest to understand systematics. These are work in progress and are by no means the final results.
 
 ![](https://github.com/eduardrusu/zMstarPDF/blob/32522b5e4098788da4bb16c80a68204049c3be51/Data/HE0435overdensities_orig.png)
 Each point in the data is the ratio of the weights (e.g. number of galaxies) in the HE0435 4'x4' field, and a field of the same size from CFHTLens. Masks cover the same regions in both fields, and CFHTLens fields with more than 50% or 75% of their area masked are removed. The best-fit values for z and Mstar from the CFHTLens catalogue are used. 
