@@ -27,3 +27,9 @@ Similar to the third plot, but this time P(z) and P(Mstar) were only considered 
 Here is a z-photoz plot using a fraction (1000 randomly selected) of the galaxies from Stefan's simulations. It seems the colors attached to the galaxies (simulated using the Bower, Guo and SA models) are realistic enough to recover their simulated redshift with BPZ. 
 
 ![](https://github.com/eduardrusu/zMstarPDF/blob/6e803b02ea2deb8ee69b4354756b1cc55a3a5da4/Data/simulated_z-z_bpz.png)
+
+![](https://github.com/eduardrusu/zMstarPDF/blob/master/Data/mstarmilleniumGuo_ugriJHK.png)
+
+![](https://github.com/eduardrusu/zMstarPDF/blob/master/Data/mstarmilleniumGuo_ugriz.png)
+
+![Weight ratios from the Millennium simulations, computed ratios using photoz and recomputed Mstar, versus ratios from "true" Mstar. The bias is much reduced if instead of summing up galaxies by different weights, we take median * number_of_galaxies](https://github.com/eduardrusu/zMstarPDF/blob/master/Data/Guo24_12.gif)
