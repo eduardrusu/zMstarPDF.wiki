@@ -43,8 +43,16 @@ Also, as shown below, the scatter is larger for smaller aperture radii.
 In the ratio plots above we have sampled from the P(z) and P(M|z) of each galaxy 20 times, but it appears that if we only take the best-fit redshift and its associated median Mstar, the scatter is slightly smaller. For this latter case, the rms on the Mstar-weighted count ratio is below:
 
 maglim/radius
+
 23 23.5 24
 
+45 0.13 0.12 0.11      
+
+60 0.11 0.10 0.09
+
+90 0.09 0.08 0.08 
+
+120 0.08 0.07 0.06
 
 
 
