@@ -44,10 +44,7 @@ In the ratio plots above we have sampled from the P(z) and P(M|z) of each galaxy
 
 maglim/radius
 23 23.5 24
-45 0.13 0.12 0.11      
-60 0.11 0.10 0.09
-90 0.09 0.08 0.08 
-120 0.08 0.07 0.06
+
 
 
 
