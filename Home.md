@@ -1,6 +1,6 @@
 # Welcome to the zMstarPDF wiki!
 
-Our goal is to infer Mstar and redshift jointly for all galaxies in our strong lens fields, our calibration (CFHTLS) fields, and the corresponding analog fields in the Millennium Simulation. We can then use these to infer, approximately, the external convergence in our lens fields - but we need to estimate the systematic errors that we have likely incurred by doing this.
+Our goal is to infer Mstar and redshift jointly for all galaxies in our strong lens fields, our calibration (CFHTLenS) fields, and the corresponding analog fields in the Millennium Simulation. We can then use these to infer, approximately, the external convergence in our lens fields - but we need to estimate the systematic errors that we have likely incurred by doing this.
 
 * **[Systematic Error Action Plan](https://github.com/eduardrusu/zMstarPDF/wiki/Plan-of-action-for-systematics-checks)**
 
