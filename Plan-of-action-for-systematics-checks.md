@@ -1,7 +1,7 @@
 Here we outline our plan of action, given the following sources of systematics that we have identified or want to explore:
 
 
-* **Photo-z estimation in the lens fields**: We want to use various photo-z codes (BPZ, EAZY, LEPHARE, STELLARPOPS) to estimate P(z) for the 4 lens fields, in order to test for systematics, since our data is not as well calibrated as CFHTLENS. 
+* **Photo-z estimation in the lens fields**: We want to use various photo-z codes (BPZ, EAZY, LEPHARE, STELLARPOPS) to estimate P(z) for the 4 lens fields, in order to test for systematics, since our data is not as well calibrated as CFHTLENS. In _[Rusu et al. 2017]_  
 
 * **Photo-z template/filter mismatch between lens and normalisation fields**: The CFHTLenS data was very carefully calibrated, and the SED templates were carefully chosen, so it may not be fruitful to use multiple codes/templates in order to re-estimate P(z) on the CFHTLENS catalogue. This would save a lot of time. Even if, for example, a certain choice of templates biases P(z) in a certain way, the biases would likely be different for the lens fields and CFHTLenS, which have different numbers of filters, with differently calibrated photometry. So using the same templates for both catalogues would not remove the bias. *How do we quantify this systematic?*
 
