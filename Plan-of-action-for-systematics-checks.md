@@ -1,4 +1,4 @@
-**Here we list the additional checks/updates we want to implement, following _Rusu et al. 2017_*:*
+**Here we list the additional checks/updates we want to implement, following _Rusu et al. 2017_**
 
 **WORK IN PROGRESS**
 
