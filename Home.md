@@ -6,7 +6,7 @@ Our goal is to infer Mstar and redshift jointly for all galaxies in our strong l
 
 -----
 
-## Latest news:
+## Latest news (2015):
 
 **WEIGHT RATIOS USING PHOTOZ AND DERIVED STELLAR MASSES**   
 
