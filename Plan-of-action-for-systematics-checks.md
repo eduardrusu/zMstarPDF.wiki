@@ -8,8 +8,6 @@
 
 4. For HE0435 we used the Sextractor-reported photometry uncertainties. I realized that this underestimates the true uncertainties, by not accounting for pixel correlations in the convolved bands. To solve this, I adopted the procedure described in _Quadri et al 2007 (AJ, 134, 1103)_. As shown in the figure below, the uncertainties are increased.
 
-![](https://github.com/eduardrusu/zMstarPDF/blob/master/Data/r.png)
-
 5. This time I am using upper limits on the fluxes of objects which have reported magnitudes below the detection limits, when estimating photoz and Mstar. 
 
 6. This time in the Millennium Simulation synthetic photometry I am also including the uncertainties in the zero-points of the real data
@@ -19,6 +17,8 @@
 8. As Tom Suggested, I will not be using a constant 1/r = 1/10" weight any longer for the galaxies within 10 arcsec of the lens 
 
 9. For the HE0435 study I only considered the Mstar error bars reported by LePhare. These do not include systematics such as due to the choice of models and dust extinction law etc., so that the Mstar for any galaxy is not known to better than ~0.3 dex. Should I artificially boost the error bar to this value for each galaxy?
+
+![](https://github.com/eduardrusu/zMstarPDF/blob/master/Data/r.png)
 
 **Below we outline our plan of action which we implemented for _Rusu et al. 2017_, given the following sources of systematics that we have identified or want to explore:**
 
