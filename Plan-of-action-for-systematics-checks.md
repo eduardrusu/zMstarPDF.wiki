@@ -1,9 +1,35 @@
 **Here we list the additional checks/updates we want to implement, following _Rusu et al. 2017_:**
 
-**WORK IN PROGRESS**
+* 1. The 5-sigma detection limit for HE0435 (_Rusu et al. 2017_) was i=24.5, and it is the same for CFHTLenS. For WFI2033 the limit is 23.1. As a result, we need to adopt a shallower limiting magnitude for the WFI2033 study. I adopted i=23 (instead of i=23 & i=24 for HE0435). In addition, to check what effect the shallow data has on the galaxy detections, I performed detections in the _i_ as well as the _i+r_ bands. 
+
+* 2. The stellar masses for the WFI2033 field galaxies are very different whether or not I include the IRAC photometry. This is likely due to some bug, and I need to fix it
+
+* 3. It is unclear to me how Scamp computes relative scalings in the FLXSCALE parameter when it produces photometry solutions on a set of individual exposures. Therefore it is hard to say how precise the final zero point of the coadded image is. This is not a problem for WFI2033, where the zero-points of each individual exposure have been calibrated by DES and I was able to compare the results, but it might be a problem for the other lenses, where we have SuprimeCam data.
+
+* 4. For HE0435 we used the Sextractor-reported photometry uncertainties. I realized that this underestimates the true uncertainties, by not accounting for pixel correlations in the convolved bands. To solve this, I adopted the procedure described in _Quadri et al 2007 (AJ,134, 1103)_. As shown in the figure below, the uncertainties are increased.
+
+
+
+
+
+* Sextractor error boosting
+ 
+
+* I am ignoring the mags for objects which are fainter than the 5 sigma limit. Or is it 1-sigma? in any case, I should change the codes for sims to do the same, though too late to do that for CFHT... And say (check this) that this is novelty from HE0435
+
+* - in simulations need to account for zpt uncertainties i-band, and overall for the mag_auto uncertainty, not just MAG_ISO
+
+- make sure this time the millennium data I do not use same constant error bars but I sample from error bars
+
+- ---Bpz suggested error bars being off: Chris said consider color dependency zero points galaxy types
+
+- do not use the 10 arcsec constant 1/r any more, as Tom suggested
+
+--for the second paper, boost error bars on stellar mass in agreement to what is known to be the total error, in Velander and Collett?
+
+
 
 **Below we outline our plan of action which we implemented for _Rusu et al. 2017_, given the following sources of systematics that we have identified or want to explore:**
-
 
 * **1. Photo-z estimation in the lens fields**: We want to use various photo-z codes (BPZ, EAZY, LEPHARE, STELLARPOPS) to estimate P(z) for the 4 lens fields, in order to test for systematics, since our data is not as well calibrated as CFHTLENS. RESULT/DECISION: In _Rusu et al. 2017_ we used 2 codes, BPZ and EAZY, and employed the best-fit photo-z value as well as 10 different samples extracted from the P(z) of each galaxy. We accounted for the resulting scatter when estimating the field under/over-density.
 
