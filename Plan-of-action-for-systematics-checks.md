@@ -16,7 +16,7 @@
 
 8. As Tom Suggested, I will not be using a constant 1/r = 1/10" weight any longer for the galaxies within 10 arcsec of the lens 
 
-9. For the HE0435 study I only considered the Mstar error bars reported by LePhare. These do not include systematics such as due to the choice of models and dust extinction law etc., so that the Mstar for any galaxy is not known to better than ~0.3 dex. Should I artificially boost the error bar to this value for each galaxy?
+9. For the HE0435 study I only considered the Mstar error bars reported by LePhare. Studies show that hese do not include systematics such as due to the choice of models and dust extinction law etc., so that the Mstar for any galaxy is not known to better than ~0.3 dex. Should I artificially boost the error bar to this value for each galaxy?
 
 ![](https://github.com/eduardrusu/zMstarPDF/blob/master/Data/r.png)
 
