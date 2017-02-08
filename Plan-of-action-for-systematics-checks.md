@@ -14,7 +14,7 @@
  
 7. For the HE0435 study, in the Millennium Simulation synthetic photometry, I used equal error bars for galaxies within a given magnitude range in a given filter. Now, I am using a distribution rather than a fixed number.
 
-8. As Tom Suggested, I will not be using a constant 1/r = 1/10" weight any longer for the galaxies within 10 arcsec of the lens 
+8. As Tom suggested, I will not be using a constant 1/r = 1/10" weight any longer for the galaxies within 10 arcsec of the lens 
 
 9. For the HE0435 study I only considered the Mstar error bars reported by LePhare. Studies show that these do not include systematics such as due to the choice of models and dust extinction law etc., so that the Mstar for any galaxy is not known to better than ~0.3 dex. Should I artificially boost the error bar to this value for each galaxy?
 
