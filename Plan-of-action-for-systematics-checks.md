@@ -1,6 +1,6 @@
 **Here we list the additional checks/updates we want to implement, following _Rusu et al. 2017_:**
 
-* 1. The 5-sigma detection limit for HE0435 (_Rusu et al. 2017_) was i=24.5, and it is the same for CFHTLenS. For WFI2033 the limit is 23.1. As a result, we need to adopt a shallower limiting magnitude for the WFI2033 study. I adopted i=23 (instead of i=23 & i=24 for HE0435). In addition, to check what effect the shallow data has on the galaxy detections, I performed detections in the _i_ as well as the _i+r_ bands. 
+* 1. The 5-sigma detection limit for HE0435 (_Rusu et al. 2017_) was i=24.5, and it is the same for CFHTLenS. For WFI2033 the limit is 23.1. As a result, we need to adopt a shallower limiting magnitude for the WFI2033 study. I adopted i=23 (instead of i=23 & i=24 for HE0435). In addition, to check what effect the shallow data has on the galaxy detections, I performed detections in the _i_ as well as the _i+r_ bands.
 
 * 2. The stellar masses for the WFI2033 field galaxies are very different whether or not I include the IRAC photometry. This is likely due to some bug, and I need to fix it
 
@@ -8,7 +8,7 @@
 
 * 4. For HE0435 we used the Sextractor-reported photometry uncertainties. I realized that this underestimates the true uncertainties, by not accounting for pixel correlations in the convolved bands. To solve this, I adopted the procedure described in _Quadri et al 2007 (AJ,134, 1103)_. As shown in the figure below, the uncertainties are increased.
 
-
+![](https://github.com/eduardrusu/zMstarPDF/blob/master/Data/r.png)
 
 
 
