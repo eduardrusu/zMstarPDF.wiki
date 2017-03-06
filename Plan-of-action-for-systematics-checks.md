@@ -2,21 +2,19 @@
 
 1. The 5-sigma detection limit for HE0435 (_Rusu et al. 2017_) was i=24.5, and it is the same for CFHTLenS. For WFI2033 the limit is 23.1. As a result, we need to adopt a shallower limiting magnitude for the WFI2033 study. I adopted i=23 (instead of i=23 & i=24 for HE0435). In addition, to check what effect the shallow data has on the galaxy detections, I performed detections in the _i_ as well as the _i+r_ bands.
 
-2. The stellar masses for the WFI2033 field galaxies are very different whether or not I include the IRAC photometry. This is likely due to some bug, and I need to fix it
+2. It is unclear to me how Scamp computes relative scalings in the FLXSCALE parameter when it produces photometry solutions on a set of individual exposures. Therefore it is hard to say how precise the final zero point of the coadded image is. This is not a problem for WFI2033, where the zero-points of each individual exposure have been calibrated by DES and I was able to compare the results, but it might be a problem for the other lenses, where we have SuprimeCam data. For the SuprimeCam data, Chris also suggested that I explore how the zero points depend on the color of the galaxies.
 
-3. It is unclear to me how Scamp computes relative scalings in the FLXSCALE parameter when it produces photometry solutions on a set of individual exposures. Therefore it is hard to say how precise the final zero point of the coadded image is. This is not a problem for WFI2033, where the zero-points of each individual exposure have been calibrated by DES and I was able to compare the results, but it might be a problem for the other lenses, where we have SuprimeCam data. For the SuprimeCam data, Chris also suggested that I explore how the zero points depend on the color of the galaxies.
+3. For HE0435 we used the Sextractor-reported photometry uncertainties. I realized that this underestimates the true uncertainties, by not accounting for pixel correlations in the convolved bands. To solve this, I adopted the procedure described in _Quadri et al 2007 (AJ, 134, 1103)_. As shown in the figure below, the uncertainties are increased.
 
-4. For HE0435 we used the Sextractor-reported photometry uncertainties. I realized that this underestimates the true uncertainties, by not accounting for pixel correlations in the convolved bands. To solve this, I adopted the procedure described in _Quadri et al 2007 (AJ, 134, 1103)_. As shown in the figure below, the uncertainties are increased.
+4. This time I am using upper limits on the fluxes of objects which have reported magnitudes below the detection limits, when estimating photoz and Mstar. 
 
-5. This time I am using upper limits on the fluxes of objects which have reported magnitudes below the detection limits, when estimating photoz and Mstar. 
-
-6. This time in the Millennium Simulation synthetic photometry I am also including the uncertainties in the zero-points of the real data
+5. This time in the Millennium Simulation synthetic photometry I am also including the uncertainties in the zero-points of the real data
  
-7. For the HE0435 study, in the Millennium Simulation synthetic photometry, I used equal error bars for galaxies within a given magnitude range in a given filter. Now, I am using a distribution rather than a fixed number.
+6. For the HE0435 study, in the Millennium Simulation synthetic photometry, I used equal error bars for galaxies within a given magnitude range in a given filter. Now, I am using a distribution rather than a fixed number.
 
-8. As Tom suggested, I will not be using a constant 1/r = 1/10" weight any longer for the galaxies within 10 arcsec of the lens 
+7. As Tom suggested, I will not be using a constant 1/r = 1/10" weight any longer for the galaxies within 10 arcsec of the lens 
 
-9. For the HE0435 study I only considered the Mstar error bars reported by LePhare. Studies show that these do not include systematics such as due to the choice of models and dust extinction law etc., so that the Mstar for any galaxy is not known to better than ~0.3 dex. Should I artificially boost the error bar to this value for each galaxy?
+8. For the HE0435 study I only considered the Mstar error bars reported by LePhare. Studies show that these do not include systematics such as due to the choice of models and dust extinction law etc., so that the Mstar for any galaxy is not known to better than ~0.3 dex. Should I artificially boost the error bar to this value for each galaxy?
 
 ![](https://github.com/eduardrusu/zMstarPDF/blob/master/Data/r.png)
 
